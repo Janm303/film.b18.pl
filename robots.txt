@@ -1,0 +1,5 @@
+# /sitemap.xml
+
+User-agent: *
+Allow: /
+Disallow: /about.html
